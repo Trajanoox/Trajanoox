@@ -1,8 +1,6 @@
 # Oi, eu sou o João
 <a href="https://www.linkedin.com/in/joao-victor-trajano"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a><a href="mailto:victortrajano42@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-Breve apresentação
-
 Sou um profissional em transição para a área da Cibersegurança, atualmente com foco em SOC e Blue Team. Estou focado no momento em construir práticas de análises de phishing e logs.
 
 ## Objetivo
